@@ -342,7 +342,7 @@ RTL Design | Digital Design | VLSI Engineering
 
 - GitHub: [@santhoshkumar-1412](https://github.com/santhoshkumar-1412) 
 - LinkedIn: [@santhosh-kumar-n-a](https://linkedin.com/in/santhosh-kumar-n-a-26b72532b)
-- 
+  
 ## 13. License
 
 This project is intended for educational and learning purposes.
